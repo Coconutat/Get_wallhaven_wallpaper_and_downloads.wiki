@@ -1,0 +1,1 @@
+Welcome to the Get_wallhaven_wallpaper_and_downloads wiki!
